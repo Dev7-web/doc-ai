@@ -1,0 +1,240 @@
+.panel {
+  display: grid;
+  gap: 1.1rem;
+  padding: 1.35rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(18, 43, 62, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--panel-shadow);
+}
+
+.header {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.header p {
+  margin: 0.32rem 0 0;
+  color: var(--ink-muted);
+}
+
+.tabRow {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tabButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(18, 43, 62, 0.12);
+  border-radius: 0.95rem;
+  background: rgba(248, 245, 239, 0.88);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.tabActive {
+  border-color: rgba(15, 118, 110, 0.36);
+  background: rgba(224, 247, 243, 0.9);
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(0, 1.1fr);
+  gap: 1rem;
+}
+
+.previewPanel,
+.detailPanel {
+  border-radius: 1.2rem;
+  background: rgba(248, 245, 239, 0.82);
+  border: 1px solid rgba(18, 43, 62, 0.08);
+  overflow: hidden;
+}
+
+.previewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid rgba(18, 43, 62, 0.08);
+}
+
+.previewHeader h3,
+.section h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.previewHeader a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.previewFrame {
+  display: block;
+  width: 100%;
+  min-height: 640px;
+  border: none;
+  background: white;
+}
+
+.detailPanel {
+  padding: 1rem;
+}
+
+.tabContent {
+  display: grid;
+  gap: 1rem;
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.statCard {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.95rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.statCard span {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+
+.statCard strong {
+  color: var(--ink-strong);
+  word-break: break-word;
+}
+
+.section {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.fieldsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.fieldCard {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.95rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(18, 43, 62, 0.06);
+}
+
+.fieldCard span {
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}
+
+.fieldCard strong {
+  color: var(--ink-strong);
+  word-break: break-word;
+}
+
+.artifactList {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.artifactList div {
+  padding: 0.95rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.artifactList dt {
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.artifactList dd {
+  margin: 0.4rem 0 0;
+  color: var(--ink-strong);
+  word-break: break-word;
+}
+
+.codeBlock {
+  margin: 0;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #102233;
+  color: #f5efe5;
+  max-height: 640px;
+  overflow: auto;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.placeholder {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(248, 245, 239, 0.88);
+  color: var(--ink-muted);
+}
+
+.placeholder strong {
+  display: block;
+  color: var(--ink-strong);
+}
+
+.placeholder p {
+  margin: 0.2rem 0 0;
+}
+
+@media (max-width: 1120px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .previewFrame {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 720px) {
+  .fieldsGrid,
+  .statGrid {
+    grid-template-columns: 1fr;
+  }
+}

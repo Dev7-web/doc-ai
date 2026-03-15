@@ -1,0 +1,14 @@
+:root {
+  --font-display: "Sora", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --bg: #f4efe5;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: #ffffff;
+  --ink: #274254;
+  --ink-strong: #112637;
+  --ink-muted: #61788a;
+  --accent: #0f766e;
+  --accent-strong: #0d5d57;
+  --highlight: #c46a2a;
+  --panel-shadow: 0 22px 60px rgba(18, 43, 62, 0.09);
+}

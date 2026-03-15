@@ -1,0 +1,38 @@
+{
+  "text": "Invoice #12345\nDate: 2025-01-15\nDue Date: 2025-02-15\n\nFrom: Acme Corp\nTo: Widget Inc\n\nDescription        Qty   Price   Total\nWidget A            10   $5.00   $50.00\nWidget B             5  $10.00   $50.00\n\nSubtotal: $100.00\nTax (10%): $10.00\nTotal: $110.00\n",
+  "pages": [
+    {
+      "page_number": 1,
+      "dimension": { "width": 612, "height": 792 },
+      "detected_languages": [
+        { "code": "en", "confidence": 0.98 }
+      ],
+      "paragraphs": [
+        { "text": "Invoice #12345", "confidence": 0.99 },
+        { "text": "Date: 2025-01-15", "confidence": 0.97 }
+      ],
+      "tables": [
+        {
+          "header_rows": [["Description", "Qty", "Price", "Total"]],
+          "body_rows": [
+            ["Widget A", "10", "$5.00", "$50.00"],
+            ["Widget B", "5", "$10.00", "$50.00"]
+          ]
+        }
+      ],
+      "form_fields": [
+        { "name": "Invoice Number:", "value": "12345", "name_confidence": 0.95, "value_confidence": 0.92 },
+        { "name": "Date:", "value": "2025-01-15", "name_confidence": 0.96, "value_confidence": 0.94 },
+        { "name": "Due Date:", "value": "2025-02-15", "name_confidence": 0.93, "value_confidence": 0.91 }
+      ]
+    }
+  ],
+  "entities": [
+    { "type": "invoice_id", "mention_text": "12345", "confidence": 0.95, "normalized_value": null },
+    { "type": "invoice_date", "mention_text": "2025-01-15", "confidence": 0.97, "normalized_value": { "text": "2025-01-15" } },
+    { "type": "due_date", "mention_text": "2025-02-15", "confidence": 0.94, "normalized_value": { "text": "2025-02-15" } },
+    { "type": "total_amount", "mention_text": "$110.00", "confidence": 0.96, "normalized_value": { "text": "110.00" } },
+    { "type": "supplier_name", "mention_text": "Acme Corp", "confidence": 0.92, "normalized_value": null },
+    { "type": "receiver_name", "mention_text": "Widget Inc", "confidence": 0.91, "normalized_value": null }
+  ]
+}

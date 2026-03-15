@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 25%),
+    radial-gradient(circle at top right, rgba(196, 106, 42, 0.18), transparent 22%),
+    linear-gradient(180deg, #f7f2e9, var(--bg));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.pageShell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.pageContent {
+  position: relative;
+  z-index: 1;
+  width: min(1380px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.ambientGlow {
+  position: absolute;
+  width: 22rem;
+  height: 22rem;
+  border-radius: 999px;
+  filter: blur(70px);
+  opacity: 0.32;
+}
+
+.ambientGlowLeft {
+  left: -7rem;
+  top: 2rem;
+  background: rgba(15, 118, 110, 0.28);
+}
+
+.ambientGlowRight {
+  right: -8rem;
+  top: 8rem;
+  background: rgba(196, 106, 42, 0.24);
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.topGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(320px, 0.95fr) minmax(0, 1.05fr);
+}
+
+.workspaceSection {
+  display: grid;
+}
+
+.errorBanner,
+.loadingCard {
+  padding: 1rem 1.1rem;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(196, 106, 42, 0.18);
+  background: rgba(255, 245, 239, 0.95);
+  color: #8c4111;
+  box-shadow: var(--panel-shadow);
+}
+
+.loadingCard {
+  color: var(--ink-strong);
+}
+
+@media (max-width: 1024px) {
+  .metricGrid,
+  .topGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .pageContent {
+    width: min(100% - 1rem, 1380px);
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+  }
+}

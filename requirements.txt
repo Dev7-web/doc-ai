@@ -1,0 +1,15 @@
+# Core GCP
+google-cloud-documentai==2.32.0
+google-cloud-storage==2.18.2
+google-cloud-bigquery==3.27.0
+
+# Cloud Functions framework
+functions-framework==3.8.1
+cloudevents==1.11.0
+
+# Local development
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.3.4
+pytest-cov==6.0.0

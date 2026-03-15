@@ -1,0 +1,13 @@
+fastapi==0.116.0
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+pydantic-settings==2.10.1
+google-cloud-documentai==2.32.0
+google-cloud-storage==2.18.2
+google-cloud-bigquery==3.27.0
+functions-framework==3.8.1
+cloudevents==1.11.0
+python-dotenv==1.0.1
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1
